@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|c:\\users\\lapte\\onedrive\\desktop\\\u0443\u043D\u0438\u0432\u0435\u0440\\profprog\\mauitodolist\\mauitodolist\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|solutionrelative:mauitodolist\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|c:\\users\\lapte\\onedrive\\desktop\\\u0443\u043D\u0438\u0432\u0435\u0440\\profprog\\mauitodolist\\mauitodolist\\todoitempage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|solutionrelative:mauitodolist\\todoitempage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MauiTodoList\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|c:\\users\\lapte\\onedrive\\desktop\\\u0443\u043D\u0438\u0432\u0435\u0440\\profprog\\mauitodolist\\mauitodolist\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|solutionrelative:mauitodolist\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|c:\\users\\lapte\\onedrive\\desktop\\\u0443\u043D\u0438\u0432\u0435\u0440\\profprog\\mauitodolist\\mauitodolist\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|solutionrelative:mauitodolist\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|c:\\users\\lapte\\onedrive\\desktop\\\u0443\u043D\u0438\u0432\u0435\u0440\\profprog\\mauitodolist\\mauitodolist\\todoitempage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|solutionrelative:mauitodolist\\todoitempage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|c:\\users\\lapte\\onedrive\\desktop\\\u0443\u043D\u0438\u0432\u0435\u0440\\profprog\\mauitodolist\\mauitodolist\\stringtoboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|solutionrelative:mauitodolist\\stringtoboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|c:\\users\\lapte\\onedrive\\desktop\\\u0443\u043D\u0438\u0432\u0435\u0440\\profprog\\mauitodolist\\mauitodolist\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|solutionrelative:mauitodolist\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\35.0.39\\tools\\Xamarin.Android.Aapt2.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|c:\\users\\lapte\\onedrive\\desktop\\\u0443\u043D\u0438\u0432\u0435\u0440\\profprog\\mauitodolist\\mauitodolist\\data\\todoitemdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|solutionrelative:mauitodolist\\data\\todoitemdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|c:\\users\\lapte\\onedrive\\desktop\\\u0443\u043D\u0438\u0432\u0435\u0440\\profprog\\mauitodolist\\mauitodolist\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEDB76D-072C-4BA6-B152-29CB44CBA032}|MauiTodoList\\MauiTodoList.csproj|solutionrelative:mauitodolist\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "MauiTodoList\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "MauiTodoList\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAwEQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T17:05:47.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\App.xaml",
+              "RelativeDocumentMoniker": "MauiTodoList\\App.xaml",
+              "ToolTip": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\App.xaml",
+              "RelativeToolTip": "MauiTodoList\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-04T08:59:52.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StringToBoolConverter.cs",
+              "DocumentMoniker": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\StringToBoolConverter.cs",
+              "RelativeDocumentMoniker": "MauiTodoList\\StringToBoolConverter.cs",
+              "ToolTip": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\StringToBoolConverter.cs",
+              "RelativeToolTip": "MauiTodoList\\StringToBoolConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T08:59:22.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoItemPage.xaml",
+              "DocumentMoniker": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\TodoItemPage.xaml",
+              "RelativeDocumentMoniker": "MauiTodoList\\TodoItemPage.xaml",
+              "ToolTip": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\TodoItemPage.xaml",
+              "RelativeToolTip": "MauiTodoList\\TodoItemPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-04T08:58:39.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiTodoList\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\MainPage.xaml.cs",
+              "RelativeToolTip": "MauiTodoList\\MainPage.xaml.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAewEAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T08:57:32.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TodoItemPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\TodoItemPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiTodoList\\TodoItemPage.xaml.cs",
+              "ToolTip": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\TodoItemPage.xaml.cs",
+              "RelativeToolTip": "MauiTodoList\\TodoItemPage.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T09:00:15.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "MauiTodoList\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\AppShell.xaml.cs",
+              "RelativeToolTip": "MauiTodoList\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T09:00:45.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MauiTodoList\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\MainPage.xaml",
+              "RelativeToolTip": "MauiTodoList\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-04T08:54:44.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Xamarin.Android.Aapt2.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\35.0.39\\tools\\Xamarin.Android.Aapt2.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\35.0.39\\tools\\Xamarin.Android.Aapt2.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\35.0.39\\tools\\Xamarin.Android.Aapt2.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\35.0.39\\tools\\Xamarin.Android.Aapt2.targets",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAowNsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-05-04T09:02:24.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TodoItemDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\Data\\TodoItemDatabase.cs",
+              "RelativeDocumentMoniker": "MauiTodoList\\Data\\TodoItemDatabase.cs",
+              "ToolTip": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\Data\\TodoItemDatabase.cs",
+              "RelativeToolTip": "MauiTodoList\\Data\\TodoItemDatabase.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T08:54:08.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\TodoItem.cs",
+              "RelativeDocumentMoniker": "MauiTodoList\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\lapte\\OneDrive\\Desktop\\\u0423\u043D\u0438\u0432\u0435\u0440\\ProfProg\\MauiTodoList\\MauiTodoList\\TodoItem.cs",
+              "RelativeToolTip": "MauiTodoList\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T08:53:04.106Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

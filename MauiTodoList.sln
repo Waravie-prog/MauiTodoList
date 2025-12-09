@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MauiTodoList", "MauiTodoList\MauiTodoList.csproj", "{ABEDB76D-072C-4BA6-B152-29CB44CBA032}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ABEDB76D-072C-4BA6-B152-29CB44CBA032}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABEDB76D-072C-4BA6-B152-29CB44CBA032}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABEDB76D-072C-4BA6-B152-29CB44CBA032}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABEDB76D-072C-4BA6-B152-29CB44CBA032}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD970100-6DD5-44DC-9D64-9962CA9843B0}
+	EndGlobalSection
+EndGlobal

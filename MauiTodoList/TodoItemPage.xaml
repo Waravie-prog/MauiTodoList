@@ -1,0 +1,19 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiTodoList.TodoItemPage"
+             Title="{Binding Name}">
+    <VerticalStackLayout Padding="10">
+        <Label Text="Name" />
+        <Entry Text="{Binding Name}" />
+        <Label Text="Notes" />
+        <Editor Text="{Binding Notes}" HeightRequest="100" />
+        <CheckBox IsChecked="{Binding Done}" IsEnabled="False" />
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="20">
+            <Button Text="Save"
+                    Clicked="OnSaveClicked" />
+            <Button Grid.Column="1"
+                    Text="Delete"
+                    Clicked="OnDeleteClicked" />
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>

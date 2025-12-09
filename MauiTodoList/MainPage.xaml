@@ -1,0 +1,41 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:MauiTodoList.Models"
+             x:Class="MauiTodoList.MainPage"
+             Title="Todo List">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Add" Clicked="OnItemAdded" />
+    </ContentPage.ToolbarItems>
+
+    <VerticalStackLayout>
+        <HorizontalStackLayout Margin="20,10,20,0">
+            <Label Text="Filter:" VerticalOptions="Center" />
+            <RadioButton Content="All" GroupName="Filter" IsChecked="{Binding ShowAll}"  CheckedChanged="OnFilterChanged"/>
+            <RadioButton Content="Active" GroupName="Filter" IsChecked="{Binding ShowActive}" CheckedChanged="OnFilterChanged"/>
+            <RadioButton Content="Completed" GroupName="Filter" IsChecked="{Binding ShowCompleted}" CheckedChanged="OnFilterChanged"/>
+        </HorizontalStackLayout>
+
+        <CollectionView x:Name="collectionView" Margin="20" SelectionMode="Single" SelectionChanged="OnSelectionChanged">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="10">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="{Binding Name}" FontSize="16" FontAttributes="Bold" Grid.Row="0" Grid.Column="0" />
+                        <Label Text="{Binding Notes}" Grid.Row="1" Grid.Column="0" />
+                        <CheckBox IsChecked="{Binding Done}" Grid.Row="0" Grid.Column="1" VerticalOptions="Center" HorizontalOptions="End" />
+
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>
